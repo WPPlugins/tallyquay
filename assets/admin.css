@@ -27,6 +27,11 @@
 
 .tallyquay-app h1{font-size:23px;font-weight:400;margin:0 0 var(--tallyquay-s4);display:flex;align-items:center;gap:var(--tallyquay-s3)}
 .tallyquay-app h1 svg{color:var(--tallyquay-accent)}
+.tallyquay-app .tallyquay-page-heading{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--tallyquay-s3);margin-bottom:var(--tallyquay-s4)}
+.tallyquay-app .tallyquay-page-heading h1{margin:0}
+.tallyquay-app .tallyquay-support-card{margin-top:var(--tallyquay-s4);padding:var(--tallyquay-s3) var(--tallyquay-s4);border:1px solid var(--tallyquay-line);border-radius:var(--tallyquay-radius);background:var(--tallyquay-sunk)}
+.tallyquay-app .tallyquay-support-card p{margin:0 0 var(--tallyquay-s2)}
+.tallyquay-app .tallyquay-support-card .button{margin-inline-start:var(--tallyquay-s3)}
 .tallyquay-app .tallyquay-tabs{display:flex;gap:var(--tallyquay-s1);border-bottom:1px solid var(--tallyquay-line);margin-bottom:var(--tallyquay-s5)}
 .tallyquay-app .tallyquay-tabs a{padding:var(--tallyquay-s3) var(--tallyquay-s4);color:var(--tallyquay-muted);text-decoration:none;border-bottom:2px solid transparent;margin-bottom:-1px;font-weight:500}
 .tallyquay-app .tallyquay-tabs a[aria-current=page]{color:var(--tallyquay-accent);border-color:var(--tallyquay-accent)}

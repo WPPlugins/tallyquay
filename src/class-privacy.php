@@ -1,6 +1,6 @@
 <?php
 /**
- * WordPress privacy guide and personal-data requests for ledger actors.
+ * WordPress privacy guide and personal-data requests.
  *
  * @package Tallyquay
  */
@@ -24,7 +24,8 @@ final class Privacy {
 			wp_add_privacy_policy_content(
 				'Tallyquay',
 				'<p>' . esc_html__( 'Tallyquay stores inventory movements locally. Its ledger can include staff user IDs, order references and notes entered by staff. The dashboard and CSV are available to roles granted shop-wide inventory audit access. Product editors can see the history of products they are allowed to edit.', 'tallyquay' ) . '</p><p>'
-				. esc_html__( 'The ledger is retained indefinitely by default. You can set a retention period in Tallyquay Settings. WordPress personal data requests can export entries attributed to a user and remove that user’s attribution and notes. Inventory quantities and order references remain in the ledger. WooCommerce handles personal data in the orders themselves.', 'tallyquay' ) . '</p>'
+				. esc_html__( 'The ledger is retained indefinitely by default. You can set a retention period in Tallyquay Settings. WordPress personal data requests can export entries attributed to a user and remove that user’s attribution and notes. Inventory quantities and order references remain in the ledger. WooCommerce handles personal data in the orders themselves.', 'tallyquay' ) . '</p><p>'
+				. esc_html__( 'The optional support card stores the first visit date, a history view count, a pause-until date and whether the support link was clicked in each staff member’s local WordPress user metadata. These fields control when the card appears. The standard WordPress personal data tools can export and erase this record.', 'tallyquay' ) . '</p>'
 			);
 		}
 	}
@@ -47,8 +48,10 @@ final class Privacy {
 
 	/** @return array|\WP_Error */
 	public static function export( string $email, int $page = 1 ) {
+		$email = strtolower( trim( $email ) );
 		try {
-			list( $rows, $done ) = self::batch( 'export', $email, $page );
+			$user = self::request_user( $email );
+			list( $rows, $done ) = self::batch( 'export', $email, $page, $user );
 		} catch ( \DomainException $error ) {
 			return new \WP_Error( 'tallyquay_export_cursor', self::restart_message() );
 		} catch ( \Throwable $error ) {
@@ -76,30 +79,64 @@ final class Privacy {
 				'data' => $fields,
 			);
 		}
+		if ( 1 === $page && $user ) {
+			try {
+				$card = Support_State::get( (int) $user->ID );
+			} catch ( \Throwable $error ) {
+				return new \WP_Error( 'tallyquay_support_unavailable', __( 'Tallyquay could not read the support card record for this request.', 'tallyquay' ) );
+			}
+			if ( null !== $card ) {
+				$unset = __( 'Not set', 'tallyquay' );
+				$data[] = array(
+					'group_id' => 'tallyquay-support',
+					'group_label' => __( 'Tallyquay support card', 'tallyquay' ),
+					'item_id' => 'tallyquay-support-' . $user->ID,
+					'data' => array(
+						array( 'name' => __( 'First visit (UTC)', 'tallyquay' ), 'value' => $card['first'] ? \gmdate( 'Y-m-d H:i:s', $card['first'] ) : $unset ),
+						array( 'name' => __( 'History views', 'tallyquay' ), 'value' => (string) $card['uses'] ),
+						array( 'name' => __( 'Pause until (UTC)', 'tallyquay' ), 'value' => $card['quiet_until'] ? \gmdate( 'Y-m-d H:i:s', $card['quiet_until'] ) : $unset ),
+						array( 'name' => __( 'Support link clicked', 'tallyquay' ), 'value' => $card['clicked'] ? __( 'Yes', 'tallyquay' ) : __( 'No', 'tallyquay' ) ),
+					),
+				);
+			}
+		}
 		return array( 'data' => $data, 'done' => $done );
 	}
 
 	public static function erase( string $email, int $page = 1 ): array {
+		$email = strtolower( trim( $email ) );
+		$user = false;
+		$removed = 0;
+		$done = true;
+		$messages = array();
 		try {
-			list( $removed, $done ) = self::batch( 'erase', $email, $page );
-			return array( 'items_removed' => $removed > 0, 'items_retained' => false, 'messages' => array(), 'done' => $done );
+			$user = self::request_user( $email );
+			list( $removed, $done ) = self::batch( 'erase', $email, $page, $user );
 		} catch ( \DomainException $error ) {
-			$message = self::restart_message();
+			$messages[] = self::restart_message();
 		} catch ( \Throwable $error ) {
-			$message = __( 'Tallyquay could not anonymize the inventory history for this request.', 'tallyquay' );
+			$messages[] = __( 'Tallyquay could not anonymize the inventory history for this request.', 'tallyquay' );
 		}
-		return array( 'items_removed' => false, 'items_retained' => true, 'messages' => array( $message ), 'done' => true );
+		$card_removed = false;
+		if ( 1 === $page && $user ) {
+			try {
+				$card_removed = Support_State::erase( (int) $user->ID );
+			} catch ( \Throwable $error ) {
+				$messages[] = __( 'Tallyquay could not erase the support card record for this request.', 'tallyquay' );
+			}
+		}
+		return array( 'items_removed' => $removed > 0 || $card_removed, 'items_retained' => ! empty( $messages ), 'messages' => $messages, 'done' => $done );
 	}
 
-	private static function batch( string $operation, string $email, int $page ): array {
+	/** @return \WP_User|false */
+	private static function request_user( string $email ) {
+		return Access::gate( 'privacy' ) ? get_user_by( 'email', $email ) : false;
+	}
+
+	private static function batch( string $operation, string $email, int $page, $user ): array {
 		global $wpdb;
 		$erase = 'erase' === $operation;
 		$empty = array( $erase ? 0 : array(), true );
-		if ( ! Access::gate( 'privacy' ) ) {
-			return $empty;
-		}
-		$email = strtolower( trim( $email ) );
-		$user = get_user_by( 'email', $email );
 		if ( ! $user ) {
 			return $empty;
 		}

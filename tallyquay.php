@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Tallyquay – Inventory Management & Stock History for WooCommerce
  * Description: Inventory management for WooCommerce store managers. Review stock history, export the inventory log to CSV, and plan reorders.
- * Version: 0.9.2
+ * Version: 0.9.3
  * Requires at least: 6.4
  * Requires PHP: 7.4
  * Requires Plugins: woocommerce
@@ -23,7 +23,7 @@ use Automattic\WooCommerce\Utilities\FeaturesUtil;
 
 defined( 'ABSPATH' ) || exit;
 
-const VERSION = '0.9.2';
+const VERSION = '0.9.3';
 
 require_once __DIR__ . '/src/autoload.php';
 

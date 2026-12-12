@@ -2,7 +2,7 @@
 # This file is distributed under the GPL-2.0-or-later license.
 msgid ""
 msgstr ""
-"Project-Id-Version: Tallyquay 0.9.2\n"
+"Project-Id-Version: Tallyquay 0.9.3\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -15,7 +15,7 @@ msgid "%1$s · %2$s left"
 msgstr ""
 
 #. translators: 1: movement reason, 2: original ledger entry number.
-#: src/admin/class-view.php:202
+#: src/admin/class-view.php:213
 #, php-format
 msgid "%1$s · reverses #%2$d"
 msgstr ""
@@ -32,8 +32,12 @@ msgstr ""
 msgid "%d months"
 msgstr ""
 
-#: src/admin/class-view.php:224
+#: src/admin/class-view.php:235
 msgid "(estimated change)"
+msgstr ""
+
+#: src/admin/support.php:91
+msgid "A coffee from you helps us keep improving it."
 msgstr ""
 
 #: src/class-lifecycle.php:25
@@ -64,7 +68,7 @@ msgstr ""
 msgid "Anyone"
 msgstr ""
 
-#: src/admin/class-adjustment-form.php:129
+#: src/admin/class-adjustment-form.php:128
 msgid "Apply adjustment"
 msgstr ""
 
@@ -72,19 +76,23 @@ msgstr ""
 msgid "Automatic WP-Cron spawning is disabled. A server cron can still run the calculation."
 msgstr ""
 
-#: src/admin/class-history-table.php:52 src/admin/class-history-table.php:128
+#: src/admin/support.php:46
+msgid "Buy the Zydeno team a coffee. Opens zydeno.com in a new tab."
+msgstr ""
+
+#: src/admin/class-history-table.php:57 src/admin/class-history-table.php:133
 msgid "By"
 msgstr ""
 
-#: src/admin/class-view.php:252
+#: src/admin/class-view.php:263
 msgid "CSV (comma)"
 msgstr ""
 
-#: src/admin/class-view.php:253
+#: src/admin/class-view.php:264
 msgid "CSV for Excel (semicolon)"
 msgstr ""
 
-#: src/admin/class-view.php:250
+#: src/admin/class-view.php:261
 msgid "CSV format"
 msgstr ""
 
@@ -92,15 +100,15 @@ msgstr ""
 msgid "Calculate now"
 msgstr ""
 
-#: src/admin/class-overview-tab.php:231
+#: src/admin/class-overview-tab.php:235
 msgid "Calculating"
 msgstr ""
 
-#: src/admin/class-adjustment-form.php:130
+#: src/admin/class-adjustment-form.php:129
 msgid "Cancel"
 msgstr ""
 
-#: src/admin/class-history-table.php:49 src/admin/class-history-table.php:125 src/admin/class-product-box.php:119 src/admin/class-product-box.php:252 src/class-privacy.php:61
+#: src/admin/class-history-table.php:54 src/admin/class-history-table.php:130 src/admin/class-product-box.php:119 src/admin/class-product-box.php:252 src/class-privacy.php:64
 msgid "Change"
 msgstr ""
 
@@ -128,7 +136,7 @@ msgstr ""
 msgid "Cleanup failed on site %d."
 msgstr ""
 
-#: src/admin/class-history-tab.php:91 src/admin/class-history-table.php:110 src/admin/class-overview-tab.php:98
+#: src/admin/class-history-tab.php:91 src/admin/class-history-table.php:115 src/admin/class-overview-tab.php:98
 msgid "Clear filters"
 msgstr ""
 
@@ -136,11 +144,11 @@ msgstr ""
 msgid "Compare the latest recorded balance with the standard WooCommerce _stock metadata."
 msgstr ""
 
-#: src/admin/class-adjustment-form.php:123
+#: src/admin/class-adjustment-form.php:122
 msgid "Concurrent changes can alter the resulting balance and stock can go below zero. WooCommerce applies its own quantity precision."
 msgstr ""
 
-#: src/admin/class-adjustment-form.php:96 src/admin/class-adjustment-form.php:101
+#: src/admin/class-adjustment-form.php:95 src/admin/class-adjustment-form.php:100
 msgid "Confirm stock adjustment"
 msgstr ""
 
@@ -148,11 +156,11 @@ msgstr ""
 msgid "Consistency results"
 msgstr ""
 
-#: src/admin/class-export.php:60 src/admin/class-history-table.php:143 src/admin/class-history-table.php:146
+#: src/admin/class-export.php:60 src/admin/class-history-table.php:148 src/admin/class-history-table.php:151
 msgid "Continue searching"
 msgstr ""
 
-#: src/admin/class-adjustment-form.php:39
+#: src/admin/class-adjustment-form.php:38
 msgid "Correction"
 msgstr ""
 
@@ -180,15 +188,15 @@ msgstr ""
 msgid "Customer checkout"
 msgstr ""
 
-#: src/admin/class-adjustment-form.php:36
+#: src/admin/class-adjustment-form.php:35
 msgid "Damaged"
 msgstr ""
 
-#: src/admin/class-history-table.php:47 src/admin/class-history-table.php:123 src/admin/class-product-box.php:118
+#: src/admin/class-history-table.php:52 src/admin/class-history-table.php:128 src/admin/class-product-box.php:118
 msgid "Date"
 msgstr ""
 
-#: src/class-privacy.php:58
+#: src/class-privacy.php:61
 msgid "Date (UTC)"
 msgstr ""
 
@@ -204,7 +212,7 @@ msgstr ""
 msgid "Delete the history table on uninstall"
 msgstr ""
 
-#: src/admin/class-adjustment-form.php:34
+#: src/admin/class-adjustment-form.php:33
 msgid "Delivery"
 msgstr ""
 
@@ -224,7 +232,7 @@ msgstr ""
 msgid "Download this part, then continue to the next part of the export."
 msgstr ""
 
-#: src/admin/class-page.php:102
+#: src/admin/class-page.php:116
 msgid "Drift"
 msgstr ""
 
@@ -256,7 +264,7 @@ msgstr ""
 msgid "End of consistency results"
 msgstr ""
 
-#: src/admin/class-overview-tab.php:230
+#: src/admin/class-overview-tab.php:234
 msgid "Enough"
 msgstr ""
 
@@ -265,13 +273,13 @@ msgid "Enter a non-negative low-stock threshold with up to four decimal places, 
 msgstr ""
 
 #. translators: 1: original adjustment ID, 2: reversal ID.
-#: src/admin/class-adjustment-form.php:120
+#: src/admin/class-adjustment-form.php:119
 #, php-format
 msgid "Entry #%1$d was already reversed by #%2$d"
 msgstr ""
 
 #. translators: %d is the stock history entry ID.
-#: src/admin/class-view.php:233
+#: src/admin/class-view.php:244
 #, php-format
 msgid "Entry #%d"
 msgstr ""
@@ -280,7 +288,7 @@ msgstr ""
 msgid "Estimate limited. Some order or refund data could not be included."
 msgstr ""
 
-#: src/admin/class-adjustment-form.php:111
+#: src/admin/class-adjustment-form.php:110
 msgid "Estimated stock after adjustment"
 msgstr ""
 
@@ -288,7 +296,7 @@ msgstr ""
 msgid "Excludes history corrections and changes with zero or unknown quantities."
 msgstr ""
 
-#: src/admin/class-view.php:256
+#: src/admin/class-view.php:267
 msgid "Export CSV"
 msgstr ""
 
@@ -304,11 +312,15 @@ msgstr ""
 msgid "First results"
 msgstr ""
 
-#. translators: %s is the maximum number of orders per forecast window.
+#: src/class-privacy.php:95
+msgid "First visit (UTC)"
+msgstr ""
+
 #: src/admin/class-overview-tab.php:224
 msgid "Forecast limited"
 msgstr ""
 
+#. translators: %s is the maximum number of orders per forecast window.
 #: src/admin/class-overview-tab.php:151
 #, php-format
 msgid "Forecast limited: more than %s orders in the window"
@@ -322,7 +334,7 @@ msgstr ""
 msgid "From"
 msgstr ""
 
-#: src/admin/class-page.php:142
+#: src/admin/class-page.php:160
 msgid "History"
 msgstr ""
 
@@ -334,16 +346,20 @@ msgstr ""
 msgid "History correction"
 msgstr ""
 
-#: src/admin/class-history-tab.php:113 src/admin/class-overview-tab.php:247
+#: src/admin/class-history-tab.php:113 src/admin/class-overview-tab.php:250
 msgid "History is unavailable. Repair the history table in Tallyquay Settings."
 msgstr ""
 
-#: src/admin/class-history-table.php:141
+#: src/admin/class-history-table.php:146
 msgid "History pages"
 msgstr ""
 
 #: src/admin/class-settings-tab.php:111
 msgid "History table maintenance"
+msgstr ""
+
+#: src/class-privacy.php:96
+msgid "History views"
 msgstr ""
 
 #: src/admin/class-view.php:33
@@ -367,7 +383,7 @@ msgid "Issue"
 msgstr ""
 
 #. translators: %d is the WooCommerce order item ID.
-#: src/admin/class-view.php:220
+#: src/admin/class-view.php:231
 #, php-format
 msgid "Item #%d"
 msgstr ""
@@ -396,7 +412,7 @@ msgstr ""
 msgid "Live stock is unavailable."
 msgstr ""
 
-#: src/admin/class-overview-tab.php:229 src/admin/class-product-box.php:71
+#: src/admin/class-overview-tab.php:233 src/admin/class-product-box.php:71
 msgid "Low"
 msgstr ""
 
@@ -412,6 +428,10 @@ msgstr ""
 msgid "Missing stock metadata"
 msgstr ""
 
+#: src/admin/support.php:56
+msgid "More from Zydeno"
+msgstr ""
+
 #: src/admin/class-overview-tab.php:134
 msgid "More products may be available."
 msgstr ""
@@ -424,7 +444,7 @@ msgstr ""
 msgid "Needs reorder only"
 msgstr ""
 
-#: src/admin/class-consistency-tab.php:61 src/admin/class-history-table.php:146 src/admin/class-view.php:191
+#: src/admin/class-consistency-tab.php:61 src/admin/class-history-table.php:151 src/admin/class-view.php:202
 msgid "Next"
 msgstr ""
 
@@ -442,6 +462,10 @@ msgstr ""
 msgid "Next scheduled reorder calculation: %s."
 msgstr ""
 
+#: src/class-privacy.php:98
+msgid "No"
+msgstr ""
+
 #: src/admin/class-consistency-tab.php:51
 msgid "No issues found in the full scan"
 msgstr ""
@@ -454,7 +478,7 @@ msgstr ""
 msgid "No matching rows in this part."
 msgstr ""
 
-#: src/admin/class-history-table.php:104
+#: src/admin/class-history-table.php:109
 msgid "No matching stock movements in this part of history."
 msgstr ""
 
@@ -466,7 +490,7 @@ msgstr ""
 msgid "No products match these filters."
 msgstr ""
 
-#: src/admin/class-history-table.php:107
+#: src/admin/class-history-table.php:112
 msgid "No stock history matches these filters."
 msgstr ""
 
@@ -492,7 +516,15 @@ msgstr ""
 msgid "Not available (stored stock differs from what WooCommerce reads)"
 msgstr ""
 
-#: src/class-privacy.php:64
+#: assets/tallyquay-support.js:61
+msgid "Not now"
+msgstr ""
+
+#: src/class-privacy.php:89
+msgid "Not set"
+msgstr ""
+
+#: src/class-privacy.php:67
 msgid "Note"
 msgstr ""
 
@@ -500,7 +532,7 @@ msgstr ""
 msgid "Note (optional)"
 msgstr ""
 
-#: src/admin/class-history-table.php:50 src/admin/class-history-table.php:126 src/admin/class-product-box.php:120
+#: src/admin/class-history-table.php:55 src/admin/class-history-table.php:131 src/admin/class-product-box.php:120
 msgid "Observed after"
 msgstr ""
 
@@ -508,11 +540,11 @@ msgstr ""
 msgid "On uninstall"
 msgstr ""
 
-#: src/admin/class-page.php:116
+#: src/admin/class-page.php:130
 msgid "Open Settings"
 msgstr ""
 
-#: src/class-privacy.php:60
+#: src/class-privacy.php:63
 msgid "Order ID"
 msgstr ""
 
@@ -530,7 +562,7 @@ msgstr ""
 msgid "Order stock restored"
 msgstr ""
 
-#: src/admin/class-adjustment-form.php:38 src/admin/class-view.php:35
+#: src/admin/class-adjustment-form.php:37 src/admin/class-view.php:35
 msgid "Other"
 msgstr ""
 
@@ -542,18 +574,22 @@ msgstr ""
 msgid "Out of stock"
 msgstr ""
 
-#: src/admin/class-page.php:141
+#: src/admin/class-page.php:159
 msgid "Overview"
 msgstr ""
 
 #. translators: 1: current page, 2: total pages.
-#: src/admin/class-view.php:188
+#: src/admin/class-view.php:199
 #, php-format
 msgid "Page %1$s of %2$s"
 msgstr ""
 
-#: src/admin/class-view.php:180
+#: src/admin/class-view.php:191
 msgid "Pagination"
+msgstr ""
+
+#: src/class-privacy.php:97
+msgid "Pause until (UTC)"
 msgstr ""
 
 #: src/admin/class-overview-tab.php:146
@@ -568,7 +604,7 @@ msgstr ""
 msgid "Preview adjustment"
 msgstr ""
 
-#: src/admin/class-history-table.php:143 src/admin/class-view.php:184
+#: src/admin/class-history-table.php:148 src/admin/class-view.php:195
 msgid "Previous"
 msgstr ""
 
@@ -576,12 +612,12 @@ msgstr ""
 msgid "Processes one sales batch. Repeat while reorder quantities are still pending."
 msgstr ""
 
-#: src/admin/class-consistency-tab.php:84 src/admin/class-history-table.php:48 src/admin/class-overview-tab.php:197
+#: src/admin/class-consistency-tab.php:84 src/admin/class-history-table.php:53 src/admin/class-overview-tab.php:197
 msgid "Product"
 msgstr ""
 
 #. translators: %d is the product or variation ID.
-#: src/admin/class-view.php:81
+#: src/admin/class-view.php:92
 #, php-format
 msgid "Product #%d"
 msgstr ""
@@ -590,7 +626,7 @@ msgstr ""
 msgid "Product (shared stock)"
 msgstr ""
 
-#: src/class-privacy.php:59
+#: src/class-privacy.php:62
 msgid "Product ID"
 msgstr ""
 
@@ -614,7 +650,7 @@ msgstr ""
 msgid "REST API"
 msgstr ""
 
-#: src/admin/class-history-tab.php:64 src/admin/class-history-table.php:51 src/admin/class-history-table.php:127 src/admin/class-product-box.php:121 src/admin/class-product-box.php:264 src/class-privacy.php:63
+#: src/admin/class-history-tab.php:64 src/admin/class-history-table.php:56 src/admin/class-history-table.php:132 src/admin/class-product-box.php:121 src/admin/class-product-box.php:264 src/class-privacy.php:66
 msgid "Reason"
 msgstr ""
 
@@ -634,7 +670,7 @@ msgstr ""
 msgid "Refund restocked"
 msgstr ""
 
-#: src/admin/class-adjustment-form.php:114
+#: src/admin/class-adjustment-form.php:113
 msgid "Relative change sent to WooCommerce:"
 msgstr ""
 
@@ -646,7 +682,7 @@ msgstr ""
 msgid "Reorder list"
 msgstr ""
 
-#: src/admin/class-overview-tab.php:228
+#: src/admin/class-overview-tab.php:232
 msgid "Reorder now"
 msgstr ""
 
@@ -658,7 +694,7 @@ msgstr ""
 msgid "Repair tables"
 msgstr ""
 
-#: src/admin/class-adjustment-form.php:37
+#: src/admin/class-adjustment-form.php:36
 msgid "Return"
 msgstr ""
 
@@ -666,7 +702,7 @@ msgstr ""
 msgid "Return to Tallyquay"
 msgstr ""
 
-#: src/admin/class-adjustment-form.php:202
+#: src/admin/class-adjustment-form.php:201
 msgid "Reverse"
 msgstr ""
 
@@ -696,7 +732,7 @@ msgstr ""
 msgid "Save this product before adjusting stock."
 msgstr ""
 
-#: src/admin/class-view.php:263
+#: src/admin/class-view.php:274
 msgid "Scroll sideways to see more columns."
 msgstr ""
 
@@ -709,7 +745,7 @@ msgid "Search for a different product or clear “Needs reorder only” to see m
 msgstr ""
 
 #. translators: 1: selected product name, 2: product ID.
-#: src/admin/class-adjustment-form.php:105
+#: src/admin/class-adjustment-form.php:104
 #, php-format
 msgid "Selected product: %1$s (#%2$d)"
 msgstr ""
@@ -728,7 +764,7 @@ msgstr ""
 msgid "Set stock quantity"
 msgstr ""
 
-#: src/admin/class-page.php:143
+#: src/admin/class-page.php:161
 msgid "Settings"
 msgstr ""
 
@@ -756,7 +792,7 @@ msgstr ""
 msgid "Status"
 msgstr ""
 
-#: src/class-privacy.php:62
+#: src/class-privacy.php:65
 msgid "Stock after"
 msgstr ""
 
@@ -780,16 +816,16 @@ msgstr ""
 msgid "Stock history appears here after the first recorded change."
 msgstr ""
 
-#: src/admin/class-page.php:124
+#: src/admin/class-page.php:139
 msgid "Stock history could not load. Reload the page to retry."
 msgstr ""
 
-#: src/admin/class-history-table.php:118
+#: src/admin/class-history-table.php:123
 msgid "Stock movements"
 msgstr ""
 
 #. translators: 1: stock owner's product name, 2: product ID.
-#: src/admin/class-adjustment-form.php:109
+#: src/admin/class-adjustment-form.php:108
 #, php-format
 msgid "Stock owner: %1$s (#%2$d)"
 msgstr ""
@@ -810,7 +846,7 @@ msgstr ""
 msgid "Stock: %s"
 msgstr ""
 
-#: src/admin/class-adjustment-form.php:35
+#: src/admin/class-adjustment-form.php:34
 msgid "Stocktake"
 msgstr ""
 
@@ -826,6 +862,18 @@ msgstr ""
 msgid "Supplier lead time must be a whole number from 0 to 3,650."
 msgstr ""
 
+#: src/admin/support.php:30
+msgid "Support Zydeno"
+msgstr ""
+
+#: src/admin/support.php:48
+msgid "Support Zydeno ♥"
+msgstr ""
+
+#: src/class-privacy.php:98
+msgid "Support link clicked"
+msgstr ""
+
 #: src/admin/class-view.php:55 src/admin/class-view.php:61
 msgid "System"
 msgstr ""
@@ -838,16 +886,24 @@ msgstr ""
 msgid "Tallyquay cleanup may be incomplete. Check the database permissions and retry uninstalling."
 msgstr ""
 
-#: src/class-privacy.php:89
+#: src/class-privacy.php:118
 msgid "Tallyquay could not anonymize the inventory history for this request."
 msgstr ""
 
-#: src/class-privacy.php:170
+#: src/class-privacy.php:207
 msgid "Tallyquay could not continue this personal data request. Restart from the first page."
+msgstr ""
+
+#: uninstall.php:18
+msgid "Tallyquay could not delete support preferences. Check the database permissions and retry uninstalling."
 msgstr ""
 
 #: src/class-lifecycle.php:344
 msgid "Tallyquay could not delete the history table. Check the database permissions and retry uninstalling."
+msgstr ""
+
+#: src/class-privacy.php:125
+msgid "Tallyquay could not erase the support card record for this request."
 msgstr ""
 
 #: src/class-lifecycle.php:33
@@ -858,8 +914,12 @@ msgstr ""
 msgid "Tallyquay could not list the sites to clean up. Check the database permissions and retry uninstalling."
 msgstr ""
 
-#: src/class-privacy.php:55
+#: src/class-privacy.php:58
 msgid "Tallyquay could not read the inventory history for this request."
+msgstr ""
+
+#: src/class-privacy.php:86
+msgid "Tallyquay could not read the support card record for this request."
 msgstr ""
 
 #: src/admin/class-settings-tab.php:42
@@ -870,11 +930,11 @@ msgstr ""
 msgid "Tallyquay could not verify standard product storage and stock filters. Stock values, Drift and adjustments are off on this site."
 msgstr ""
 
-#: src/class-privacy.php:34 src/class-privacy.php:42 src/class-privacy.php:74
+#: src/class-privacy.php:35 src/class-privacy.php:43 src/class-privacy.php:77
 msgid "Tallyquay inventory history"
 msgstr ""
 
-#: src/admin/class-page.php:97
+#: src/admin/class-page.php:111
 msgid "Tallyquay sections"
 msgstr ""
 
@@ -882,12 +942,16 @@ msgstr ""
 msgid "Tallyquay starts recording from the first change. Place a test order or adjust a product to see it here."
 msgstr ""
 
-#: src/admin/class-page.php:44
+#: src/admin/class-page.php:47
 msgid "Tallyquay stock capture is paused until the history schema is ready."
 msgstr ""
 
 #: src/class-privacy.php:26
 msgid "Tallyquay stores inventory movements locally. Its ledger can include staff user IDs, order references and notes entered by staff. The dashboard and CSV are available to roles granted shop-wide inventory audit access. Product editors can see the history of products they are allowed to edit."
+msgstr ""
+
+#: src/class-privacy.php:92
+msgid "Tallyquay support card"
 msgstr ""
 
 #: src/admin/class-history-tab.php:127
@@ -902,11 +966,11 @@ msgstr ""
 msgid "The CSV uses current stock and the latest available sales estimate for this catalog batch. It can differ from the displayed list."
 msgstr ""
 
-#: src/admin/class-adjustment-form.php:239
+#: src/admin/class-adjustment-form.php:238
 msgid "The adjustment request encountered an error. Check current stock before making another adjustment."
 msgstr ""
 
-#: src/admin/class-adjustment-form.php:227
+#: src/admin/class-adjustment-form.php:226
 msgid "The current stock could not be verified. Open a new preview to try again."
 msgstr ""
 
@@ -926,7 +990,7 @@ msgstr ""
 msgid "The history table is missing or unavailable. Ask a shop manager to repair it in Tallyquay Settings."
 msgstr ""
 
-#: src/admin/class-page.php:115
+#: src/admin/class-page.php:129
 msgid "The history table is missing or unavailable. Open Settings and choose “Repair tables”, or deactivate and reactivate Tallyquay."
 msgstr ""
 
@@ -942,7 +1006,11 @@ msgstr ""
 msgid "The ledger is retained indefinitely by default. You can set a retention period in Tallyquay Settings. WordPress personal data requests can export entries attributed to a user and remove that user’s attribution and notes. Inventory quantities and order references remain in the ledger. WooCommerce handles personal data in the orders themselves."
 msgstr ""
 
-#: src/admin/class-adjustment-form.php:233
+#: src/class-privacy.php:28
+msgid "The optional support card stores the first visit date, a history view count, a pause-until date and whether the support link was clicked in each staff member’s local WordPress user metadata. These fields control when the card appears. The standard WordPress personal data tools can export and erase this record."
+msgstr ""
+
+#: src/admin/class-adjustment-form.php:232
 msgid "The product's stock settings changed. Open a new preview."
 msgstr ""
 
@@ -962,19 +1030,19 @@ msgstr ""
 msgid "The stock comparison failed. Reload the page to retry."
 msgstr ""
 
-#: src/admin/class-adjustment-form.php:223
+#: src/admin/class-adjustment-form.php:222
 msgid "The stock quantity read from WooCommerce differed from the quantity read from the database. The adjustment was not sent. Open a new preview to try again."
 msgstr ""
 
-#: src/admin/class-page.php:135
+#: src/admin/class-page.php:153
 msgid "This Tallyquay action is unavailable or you do not have permission."
 msgstr ""
 
-#: src/admin/class-adjustment-form.php:231
+#: src/admin/class-adjustment-form.php:230
 msgid "This change is not possible with the store's stock precision (up to four decimal places)."
 msgstr ""
 
-#: src/admin/class-adjustment-form.php:229
+#: src/admin/class-adjustment-form.php:228
 msgid "This change is not possible with the store's stock precision (whole units only)."
 msgstr ""
 
@@ -982,15 +1050,15 @@ msgstr ""
 msgid "This check covers products and variations with history that manage their own stock. Variations that share stock are checked through their parent."
 msgstr ""
 
-#: src/admin/class-adjustment-form.php:237
+#: src/admin/class-adjustment-form.php:236
 msgid "This confirmation is invalid or expired. Open a new preview to make an adjustment."
 msgstr ""
 
-#: src/admin/class-adjustment-form.php:235
+#: src/admin/class-adjustment-form.php:234
 msgid "This entry was recorded on a different stock (the product's stock settings changed since). Make a manual adjustment instead."
 msgstr ""
 
-#: src/admin/class-adjustment-form.php:46 src/admin/class-adjustment-form.php:63 src/admin/class-adjustment-form.php:146
+#: src/admin/class-adjustment-form.php:45 src/admin/class-adjustment-form.php:62 src/admin/class-adjustment-form.php:145
 msgid "This stock adjustment is unavailable."
 msgstr ""
 
@@ -1002,7 +1070,7 @@ msgstr ""
 msgid "To keep SKUs like 00123 exactly, import the CSV in Excel via Data → From Text/CSV and set the SKU column to Text."
 msgstr ""
 
-#: src/admin/class-history-table.php:108
+#: src/admin/class-history-table.php:113
 msgid "Try a different product, user, reason or date range."
 msgstr ""
 
@@ -1010,11 +1078,11 @@ msgstr ""
 msgid "Uninstall clears settings and positive audit grants. Explicit denials are kept. Reinstalling with retained history restores the Administrator role grant when it has no explicit denial. Grant Shop Managers access again as needed."
 msgstr ""
 
-#: src/admin/class-overview-tab.php:232
+#: src/admin/class-overview-tab.php:236
 msgid "Unknown"
 msgstr ""
 
-#: src/admin/class-page.php:47
+#: src/admin/class-page.php:50
 msgid "Update database"
 msgstr ""
 
@@ -1052,12 +1120,20 @@ msgstr ""
 msgid "View products"
 msgstr ""
 
-#: src/admin/class-adjustment-form.php:215
+#: src/admin/class-adjustment-form.php:214
 msgid "WooCommerce did not report a stock change. Check the product before trying again."
 msgstr ""
 
 #: src/admin/class-overview-tab.php:161
 msgid "WordPress has no scheduled run for the reorder calculation."
+msgstr ""
+
+#: src/class-privacy.php:98
+msgid "Yes"
+msgstr ""
+
+#: src/admin/support.php:55
+msgid "by Zydeno"
 msgstr ""
 
 #: src/admin/class-overview-tab.php:37

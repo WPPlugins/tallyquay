@@ -38,6 +38,11 @@ final class History_Table {
 		return $this->has_history;
 	}
 
+	/** True when this view displayed stock movements. */
+	public function has_entries(): bool {
+		return ! empty( $this->items ) && ! History::reversed_dates( $this->filters );
+	}
+
 	public function users(): array {
 		return $this->users;
 	}

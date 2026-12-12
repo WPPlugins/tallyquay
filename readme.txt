@@ -1,10 +1,11 @@
 === Tallyquay – Inventory Management & Stock History for WooCommerce ===
 Contributors: zydeno
+Donate link: https://zydeno.com/donate/?from=tallyquay
 Tags: woocommerce inventory management, stock management, woocommerce stock history, inventory log, reorder planning
 Requires at least: 6.4
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.9.2
+Stable tag: 0.9.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -47,6 +48,8 @@ Shop-wide screens and CSV require both `manage_woocommerce` and `tallyquay_audit
 WordPress personal data exports include ledger entries attributed to the requested account. Erasure removes the account's attribution and notes from those entries. Quantities, dates and order references remain for the inventory record. WooCommerce handles personal data in the orders themselves. Keep personal information out of free-text notes. History is kept indefinitely by default. Change retention or choose deletion on uninstall in Tallyquay Settings.
 
 Export and erasure use the standard WordPress callbacks with email and page number. Pages continue by ledger entry ID. As with WordPress core, the email identifies its current account. If an address has been reassigned while a request is pending, the request can apply to the new account.
+
+The optional support card keeps only a small record of dates, a use count and your choice in your WordPress user meta and sends none of this information outside your site. The standard WordPress personal data export and erasure tools cover this record.
 
 == Installation ==
 
@@ -139,6 +142,9 @@ The plugin is written in English and ready for translation. Translations are del
 2. Stock history showing quantity changes, reasons, order references, and recorded users, with filters and CSV export.
 
 == Changelog ==
+
+= 0.9.3 =
+* Add Zydeno studio and support links and an optional support card on the Tallyquay screen.
 
 = 0.9.2 =
 * Record WooCommerce stock reports on active sites with a ready history schema. Keep zero-change Set reports and show current balance differences in read-only Drift.
